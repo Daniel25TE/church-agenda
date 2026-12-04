@@ -2,10 +2,10 @@
   "wardName": "Barrio Westland 5",
   "stakeName": "Estaca West Jordan Utah Wasatch Meadows",
   "churchName": "De la Iglesia de Jesucristo de los Santos de los Últimos Días",
-  "date": "Domingo 3 de Diciembre 2026",
+  "date": "Domingo 6 de Diciembre 2026",
   "greeting": "BIENVENIDOS",
   "coverImage": "cover.jpeg",
-  "coverCaption": "Jonah on the Beach at Nineveh [Jonás en la playa de Nínive], por Daniel Lewis",
+  "coverCaption": "In the Beginning Was the Word, by Eva Timothy",
   "announcements": [],
   "leaders": {
     "obispado": [
@@ -14,10 +14,10 @@
       { "title": "2do Consejero", "name": "Jorge Miguel Navarrete", "phone": "385-542-6821" }
     ],
     "secretarios": [
-      { "title": "Secretario Ejecutivo", "name": "Eddy Acuña", "phone": "801-347-0516" },
+      { "title": "Secretario Ejecutivo", "name": "Daniel Llumiquinga", "phone": "801-509-2879" },
       { "title": "Secretario de Barrio", "name": "Martin Lovon", "phone": "801-836-2649" }
     ],
-    "auxiliares": [
+    "Presidencias": [
       { "title": "Pte Cuórum de Élderes", "name": "David Alvarez", "phone": "385-235-4159" },
       { "title": "Pta Sociedad de Socorro", "name": "Diana Jimenez", "phone": "801-971-3406" },
       { "title": "Pta Mujeres Jóvenes", "name": "Yesica Bravo", "phone": "385-212-6708" },
