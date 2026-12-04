@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa Sacramental</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="page">
+    <section class="cover" id="cover"></section>
+
+    <div class="content">
+      <section class="card card--announcements">
+        <h2 class="card-title">Anuncios</h2>
+        <ul class="announcements-list" id="announcements"></ul>
+      </section>
+
+      <section class="card card--agenda">
+        <h2 class="card-title">Programa Sacramental</h2>
+        <div id="agenda"></div>
+      </section>
+
+      <section class="card card--leaders">
+        <button class="card-title card-title--toggle" id="leaders-toggle" aria-expanded="false">
+          Números de Líderes
+          <span class="toggle-arrow"></span>
+        </button>
+        <div class="leaders-body" id="leaders-body">
+          <div id="leaders"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    fetch("program.json")
+      .then(res => res.json())
+      .then(render)
+      .catch(() => {
+        document.querySelector(".page").innerHTML =
+          '<p style="text-align:center;padding:2rem;color:#888;">No se pudo cargar el programa.</p>';
+      });
+
+    function render(data) {
+      renderCover(data);
+      renderAnnouncements(data.announcements);
+      renderLeaders(data.leaders);
+      renderAgenda(data.agenda);
+    }
+
+    function renderCover(data) {
+      const el = document.getElementById("cover");
+      el.innerHTML = `
+        ${data.date ? `<div class="cover-date">${esc(data.date)}</div>` : ""}
+        ${data.greeting ? `<h1 class="cover-greeting">${esc(data.greeting)}</h1>` : ""}
+        ${data.coverImage ? `<img class="cover-image" src="${esc(data.coverImage)}" alt="">` : ""}
+        ${data.coverCaption ? `<div class="cover-caption">${esc(data.coverCaption)}</div>` : ""}
+        <div class="cover-info">
+          ${data.wardName ? `<div class="cover-ward">${esc(data.wardName)},</div>` : ""}
+          ${data.stakeName ? `<div class="cover-stake">${esc(data.stakeName)}</div>` : ""}
+          ${data.churchName ? `<div class="cover-church">${esc(data.churchName)}</div>` : ""}
+        </div>
+      `;
+    }
+
+    function renderAnnouncements(items) {
+      const el = document.getElementById("announcements");
+      if (!items || items.length === 0) {
+        el.closest(".card").style.display = "none";
+        return;
+      }
+      el.innerHTML = items.map(a => `<li>${esc(a)}</li>`).join("");
+    }
+
+    function renderLeaders(leaders) {
+      const el = document.getElementById("leaders");
+      if (!leaders) { el.innerHTML = ""; return; }
+
+      const groups = [
+        { key: "obispado", title: "Obispado" },
+        { key: "secretarios", title: "Secretarios" },
+        { key: "auxiliares", title: "Auxiliares" }
+      ];
+
+      el.innerHTML = groups
+        .filter(g => leaders[g.key] && leaders[g.key].length)
+        .map(g => `
+          <div class="leader-group">
+            <div class="leader-group-title">${esc(g.title)}</div>
+            ${leaders[g.key].map(p => `
+              <div class="leader-entry">
+                <span class="leader-info">
+                  <span class="name">${esc(p.name)}</span>
+                  <span class="title">(${esc(p.title)})</span>
+                </span>
+                ${p.phone ? `<span class="phone">${esc(p.phone)}</span>` : ""}
+              </div>
+            `).join("")}
+          </div>
+        `).join("");
+    }
+
+    function renderAgenda(items) {
+      const el = document.getElementById("agenda");
+      if (!items || items.length === 0) { el.innerHTML = ""; return; }
+
+      el.innerHTML = items.map(item => {
+        switch (item.type) {
+          case "heading":
+            return `<div class="agenda-heading">${esc(item.text)}</div>`;
+
+          case "item":
+            return `
+              <div class="agenda-item">
+                <span class="label">${esc(item.label)}</span>
+                <span class="value">${esc(item.value)}</span>
+              </div>`;
+
+          case "hymn":
+            return `
+              <div class="agenda-hymn">
+                <span class="label">${esc(item.label)}:</span>
+                <span class="hymn-number">#${item.number}</span>
+                <span class="hymn-title">"${esc(item.title)}"</span>
+                ${item.director ? `<div class="hymn-director">Por: ${esc(item.director)}</div>` : ""}
+              </div>`;
+
+          case "speaker":
+            return `
+              <div class="agenda-speaker">
+                <span class="label">Discursante:</span>
+                <span class="speaker-name">${esc(item.name)}</span>
+                ${item.topic ? `<span class="speaker-topic">— ${esc(item.topic)}</span>` : ""}
+              </div>`;
+
+          case "musical":
+            return `
+              <div class="agenda-musical">
+                <span class="label">${esc(item.label || "Número Musical")}:</span>
+                <span class="musical-detail">${esc(item.performer)}</span>
+                ${item.piece ? `<span class="musical-piece"> — ${esc(item.piece)}</span>` : ""}
+              </div>`;
+
+          case "note":
+            return `<div class="agenda-note">${esc(item.text)}</div>`;
+
+          default:
+            return "";
+        }
+      }).join("");
+    }
+
+    function esc(str) {
+      if (!str) return "";
+      const d = document.createElement("div");
+      d.textContent = str;
+      return d.innerHTML;
+    }
+
+    // --- Collapsible leaders with smooth animation ---
+    document.getElementById("leaders-toggle").addEventListener("click", function () {
+      const btn = this;
+      const body = document.getElementById("leaders-body");
+      const isOpen = btn.getAttribute("aria-expanded") === "true";
+
+      if (isOpen) {
+        // Collapse: set explicit height, then transition to 0
+        body.style.height = body.scrollHeight + "px";
+        requestAnimationFrame(() => {
+          body.style.height = "0";
+        });
+        btn.setAttribute("aria-expanded", "false");
+      } else {
+        // Expand: transition from 0 to scrollHeight
+        body.style.height = body.scrollHeight + "px";
+        btn.setAttribute("aria-expanded", "true");
+
+        // Scroll the section into view smoothly
+        setTimeout(() => {
+          btn.closest(".card--leaders").scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 150);
+      }
+    });
+
+    // Clean up height after expand transition ends
+    document.getElementById("leaders-body").addEventListener("transitionend", function () {
+      if (document.getElementById("leaders-toggle").getAttribute("aria-expanded") === "true") {
+        this.style.height = "auto";
+      }
+    });
+  </script>
+
+</body>
+</html>

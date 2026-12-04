@@ -1,0 +1,389 @@
+/* ============================================
+   Programa Sacramental — Estilos
+   ============================================ */
+
+/* --- Variables --- */
+:root {
+  --color-bg: #f0f0f0;
+  --color-card: #ffffff;
+  --color-text: #2c2c2c;
+  --color-text-muted: #666666;
+  --color-accent: #2a5a8c;
+  --color-accent-light: #d0dce8;
+  --color-divider: #2a5a8c;
+  --color-heading-bg: #f7f9fc;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --radius: 8px;
+  --max-width: 960px;
+}
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Page Container --- */
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+/* --- Cover Section --- */
+.cover {
+  text-align: center;
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cover-date {
+  font-size: clamp(0.8rem, 2vw, 0.95rem);
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.cover-greeting {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.08em;
+  margin: 0.2em 0 0.6em;
+}
+
+.cover-image {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.cover-caption {
+  font-size: clamp(0.72rem, 1.6vw, 0.82rem);
+  color: var(--color-text-muted);
+  font-style: italic;
+  margin-top: 0.5em;
+  line-height: 1.4;
+}
+
+.cover-info {
+  margin-top: 0.8em;
+  font-style: italic;
+  line-height: 1.5;
+  font-size: clamp(0.78rem, 1.8vw, 0.9rem);
+  color: var(--color-text);
+}
+
+/* --- Desktop --- */
+
+/* --- Content Grid --- */
+.content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* --- Card (shared) --- */
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.card-title {
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  font-weight: 700;
+  color: var(--color-accent);
+  border-bottom: 2px solid var(--color-accent-light);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* --- Announcements --- */
+.announcements-list {
+  list-style: none;
+}
+
+.announcements-list li {
+  padding: 0.5em 0;
+  border-bottom: 1px solid #eee;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+}
+
+.announcements-list li:last-child {
+  border-bottom: none;
+}
+
+.announcements-list li::before {
+  content: "•";
+  color: var(--color-accent);
+  font-weight: bold;
+  margin-right: 0.5em;
+}
+
+/* --- Leader Directory --- */
+.leader-group {
+  margin-bottom: 1rem;
+}
+
+.leader-group:last-child {
+  margin-bottom: 0;
+}
+
+.leader-group-title {
+  font-size: clamp(0.8rem, 1.8vw, 0.88rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.leader-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.3em 0;
+  font-size: clamp(0.82rem, 1.9vw, 0.92rem);
+  border-bottom: 1px dotted #ddd;
+  gap: 0.5em;
+}
+
+.leader-entry:last-child {
+  border-bottom: none;
+}
+
+.leader-entry .leader-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em;
+  align-items: baseline;
+}
+
+.leader-entry .name {
+  font-weight: 600;
+}
+
+.leader-entry .title {
+  color: var(--color-text-muted);
+  font-size: 0.9em;
+}
+
+.leader-entry .phone {
+  white-space: nowrap;
+  color: var(--color-text-muted);
+  font-size: 0.9em;
+}
+
+/* --- Meeting Agenda --- */
+.agenda-heading {
+  font-size: clamp(0.82rem, 2vw, 0.92rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  background: var(--color-heading-bg);
+  padding: 0.4em 0.6em;
+  margin: 1rem 0 0.5rem;
+  border-left: 3px solid var(--color-divider);
+  font-weight: 700;
+}
+
+.agenda-heading:first-child {
+  margin-top: 0;
+}
+
+.agenda-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35em 0;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.agenda-item .label {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.agenda-item .value {
+  text-align: right;
+}
+
+.agenda-hymn {
+  padding: 0.5em 0;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.agenda-hymn .label {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.agenda-hymn .hymn-title {
+  font-style: italic;
+}
+
+.agenda-hymn .hymn-number {
+  color: var(--color-text-muted);
+  font-size: 0.9em;
+}
+
+.agenda-hymn .hymn-director {
+  font-size: 0.88em;
+  color: var(--color-text-muted);
+  margin-top: 0.15em;
+  padding-left: 1em;
+}
+
+.agenda-speaker {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4em 0;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.agenda-speaker .label {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.agenda-speaker .speaker-name {
+  text-align: right;
+}
+
+.agenda-speaker .speaker-topic {
+  color: var(--color-text-muted);
+  font-style: italic;
+  margin-left: 0.3em;
+}
+
+.agenda-musical {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4em 0;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.agenda-musical .label {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.agenda-musical .musical-detail {
+  text-align: right;
+}
+
+.agenda-musical .musical-piece {
+  font-style: italic;
+}
+
+.agenda-note {
+  padding: 0.5em 0;
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+  color: var(--color-text);
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* --- Collapsible Leaders --- */
+.card-title--toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  user-select: none;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.toggle-arrow {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  border-right: 2px solid var(--color-accent);
+  border-bottom: 2px solid var(--color-accent);
+  transform: rotate(-45deg);
+  transition: transform 0.35s ease;
+  flex-shrink: 0;
+  margin-left: 0.5em;
+}
+
+.card-title--toggle[aria-expanded="true"] .toggle-arrow {
+  transform: rotate(45deg);
+}
+
+.leaders-body {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.4s ease;
+}
+
+.card-title--toggle[aria-expanded="true"] + .leaders-body {
+  margin-top: 1rem;
+}
+
+/* --- Desktop --- */
+
+/* --- Print Styles --- */
+@media print {
+  body {
+    background: white;
+    font-size: 10pt;
+  }
+
+  .page {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+    break-inside: avoid;
+  }
+
+  .leaders-body {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .toggle-arrow {
+    display: none;
+  }
+
+  .cover {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+
+  .agenda-heading {
+    background: var(--color-heading-bg);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "wardName": "Barrio Westland 5",
+  "stakeName": "Estaca West Jordan Utah Wasatch Meadows",
+  "churchName": "De la Iglesia de Jesucristo de los Santos de los Últimos Días",
+  "date": "Domingo 3 de Diciembre 2026",
+  "greeting": "BIENVENIDOS",
+  "coverImage": "cover.jpeg",
+  "coverCaption": "Jonah on the Beach at Nineveh [Jonás en la playa de Nínive], por Daniel Lewis",
+  "announcements": [],
+  "leaders": {
+    "obispado": [
+      { "title": "Obispo", "name": "Isaac Gutierrez", "phone": "385-299-1482" },
+      { "title": "1er Consejero", "name": "Luis Bravo", "phone": "385-477-8214" },
+      { "title": "2do Consejero", "name": "Jorge Miguel Navarrete", "phone": "385-542-6821" }
+    ],
+    "secretarios": [
+      { "title": "Secretario Ejecutivo", "name": "Eddy Acuña", "phone": "801-347-0516" },
+      { "title": "Secretario de Barrio", "name": "Martin Lovon", "phone": "801-836-2649" }
+    ],
+    "auxiliares": [
+      { "title": "Pte Cuórum de Élderes", "name": "David Alvarez", "phone": "385-235-4159" },
+      { "title": "Pta Sociedad de Socorro", "name": "Diana Jimenez", "phone": "801-971-3406" },
+      { "title": "Pta Mujeres Jóvenes", "name": "Yesica Bravo", "phone": "385-212-6708" },
+      { "title": "Pte Escuela Dominical", "name": "Juan Vittal", "phone": "385-576-6969" },
+      { "title": "Pta Primaria", "name": "Cristina Navarrete", "phone": "801-860-6337" }
+    ]
+  },
+  "agenda": [
+    { "type": "item", "label": "Preside", "value": "Obispo Isaac Gutierrez" },
+    { "type": "item", "label": "Dirige", "value": "Obispo Isaac Gutierrez" },
+    { "type": "item", "label": "Preludio", "value": "Neyza Navarrete" },
+    { "type": "item", "label": "Directora de Música", "value": "Sandra Flores" },
+
+    { "type": "item", "label": "Anuncios", "value": "Obispo Isaac Gutierrez" },
+
+    { "type": "hymn", "label": "Primer Himno", "title": "Te damos señor nuestras gracias", "number": 10, "director": "Josue Arellano" },
+    { "type": "item", "label": "Primera Oración", "value": "Por Invitación" },
+
+    { "type": "heading", "text": "Asuntos de barrio y asuntos de estaca" },
+
+    { "type": "hymn", "label": "Himno Sacramental", "title": "El Padre tanto nos amó", "number": 112, "director": "Neyza Navarrete" },
+
+    { "type": "note", "text": "Administración de la Santa Cena — Sacerdocio" },
+
+    { "type": "heading", "text": "Discursos y Música" },
+    { "type": "speaker", "name": "Carmen Real" },
+    { "type": "musical", "label": "Número Musical", "performer": "Adam y Maria Laura Cruz" },
+    { "type": "speaker", "name": "Shad Carlson" },
+
+    { "type": "heading", "text": "Clausura" },
+    { "type": "hymn", "label": "Último Himno", "title": "Cuenta tus bendiciones", "number": 157, "director": "Josue Arellano" },
+    { "type": "item", "label": "Última Oración", "value": "Por Invitación" }
+  ]
+}
