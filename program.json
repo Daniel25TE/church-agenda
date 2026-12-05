@@ -2,7 +2,7 @@
   "wardName": "Barrio Westland 5",
   "stakeName": "Estaca West Jordan Utah Wasatch Meadows",
   "churchName": "De la Iglesia de Jesucristo de los Santos de los Últimos Días",
-  "date": "Domingo 3 de Diciembre 2026",
+  "date": "Domingo 6 de Diciembre 2026",
   "greeting": "BIENVENIDOS",
   "coverImage": "cover.jpeg",
   "coverCaption": "In the Beginning Was the Word, by Eva Timothy",
@@ -28,17 +28,17 @@
   "agenda": [
     { "type": "item", "label": "Preside", "value": "Obispo Isaac Gutierrez" },
     { "type": "item", "label": "Dirige", "value": "Obispo Isaac Gutierrez" },
-    { "type": "item", "label": "Preludio", "value": "Neyza Navarrete" },
+    { "type": "item", "label": "Preludio", "value": "Timothy Gutierrez" },
     { "type": "item", "label": "Directora de Música", "value": "Sandra Flores" },
 
     { "type": "item", "label": "Anuncios", "value": "Obispo Isaac Gutierrez" },
 
-    { "type": "hymn", "label": "Primer Himno", "title": "Te damos señor nuestras gracias", "number": 10, "director": "Josue Arellano" },
+    { "type": "hymn", "label": "Primer Himno", "title": "Te damos señor nuestras gracias", "number": 10, "director": "Henry Fernandez" },
     { "type": "item", "label": "Primera Oración", "value": "Por Invitación" },
 
     { "type": "heading", "text": "Asuntos de barrio y asuntos de estaca" },
 
-    { "type": "hymn", "label": "Himno Sacramental", "title": "El Padre tanto nos amó", "number": 112, "director": "Neyza Navarrete" },
+    { "type": "hymn", "label": "Himno Sacramental", "title": "El Padre tanto nos amó", "number": 112, "director": "Timothy Gutierrez" },
 
     { "type": "note", "text": "Administración de la Santa Cena — Sacerdocio" },
 
@@ -48,7 +48,7 @@
     { "type": "speaker", "name": "Shad Carlson" },
 
     { "type": "heading", "text": "Clausura" },
-    { "type": "hymn", "label": "Último Himno", "title": "Cuenta tus bendiciones", "number": 157, "director": "Josue Arellano" },
+    { "type": "hymn", "label": "Último Himno", "title": "Cuenta tus bendiciones", "number": 157, "director": "Henry Fernandez" },
     { "type": "item", "label": "Última Oración", "value": "Por Invitación" }
   ]
 }
