@@ -33,22 +33,19 @@
 
     { "type": "item", "label": "Anuncios", "value": "Obispo Isaac Gutierrez" },
 
-    { "type": "hymn", "label": "Primer Himno", "title": "Te damos señor nuestras gracias", "number": 10, "director": "Henry Fernandez" },
+    { "type": "hymn", "label": "Primer Himno", "title": "Creo en Cristo", "number": 72, "director": "Henry Fernandez" },
     { "type": "item", "label": "Primera Oración", "value": "Por Invitación" },
 
     { "type": "heading", "text": "Asuntos de barrio y asuntos de estaca" },
 
-    { "type": "hymn", "label": "Himno Sacramental", "title": "El Padre tanto nos amó", "number": 112, "director": "Timothy Gutierrez" },
+    { "type": "hymn", "label": "Himno Sacramental", "title": "Jesús de Nazaret", "number": 105, "director": "Timothy Gutierrez" },
 
     { "type": "note", "text": "Administración de la Santa Cena — Sacerdocio" },
 
-    { "type": "heading", "text": "Discursos y Música" },
-    { "type": "speaker", "name": "Carmen Real" },
-    { "type": "musical", "label": "Número Musical", "performer": "Adam y Maria Laura Cruz" },
-    { "type": "speaker", "name": "Shad Carlson" },
+    { "type": "heading", "text": "Testimonios" },
 
     { "type": "heading", "text": "Clausura" },
-    { "type": "hymn", "label": "Último Himno", "title": "Cuenta tus bendiciones", "number": 157, "director": "Henry Fernandez" },
+    { "type": "hymn", "label": "Último Himno", "title": "Yo sé que vive mi Señor", "number": 73, "director": "Henry Fernandez" },
     { "type": "item", "label": "Última Oración", "value": "Por Invitación" }
   ]
 }
