@@ -12,11 +12,6 @@
     <section class="cover" id="cover"></section>
 
     <div class="content">
-      <section class="card card--announcements">
-        <h2 class="card-title">Anuncios</h2>
-        <ul class="announcements-list" id="announcements"></ul>
-      </section>
-
       <section class="card card--agenda">
         <h2 class="card-title">Programa Sacramental</h2>
         <div id="agenda"></div>
@@ -45,7 +40,6 @@
 
     function render(data) {
       renderCover(data);
-      renderAnnouncements(data.announcements);
       renderLeaders(data.leaders);
       renderAgenda(data.agenda);
     }
@@ -63,15 +57,6 @@
           ${data.churchName ? `<div class="cover-church">${esc(data.churchName)}</div>` : ""}
         </div>
       `;
-    }
-
-    function renderAnnouncements(items) {
-      const el = document.getElementById("announcements");
-      if (!items || items.length === 0) {
-        el.closest(".card").style.display = "none";
-        return;
-      }
-      el.innerHTML = items.map(a => `<li>${esc(a)}</li>`).join("");
     }
 
     function renderLeaders(leaders) {
