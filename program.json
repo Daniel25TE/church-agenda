@@ -2,10 +2,10 @@
   "wardName": "Barrio Westland 5",
   "stakeName": "Estaca West Jordan Utah Wasatch Meadows",
   "churchName": "De la Iglesia de Jesucristo de los Santos de los Últimos Días",
-  "date": "Domingo 6 de Diciembre 2026",
+  "date": "Domingo 13 de Diciembre 2026",
   "greeting": "BIENVENIDOS",
-  "coverImage": "cover.jpeg",
-  "coverCaption": "In the Beginning Was the Word, by Eva Timothy",
+  "coverImage": "laie_hawaii_temple_lds.jpeg",
+  "coverCaption": "Hawaii Temple — A village at the Polynesian Cultural Center in Hawaii.",
   "leaders": {
     "obispado": [
       { "title": "Obispo", "name": "Isaac Gutierrez", "phone": "385-299-1482" },
@@ -26,28 +26,30 @@
   },
   "agenda": [
     { "type": "item", "label": "Preside", "value": "Obispo Isaac Gutierrez" },
-    { "type": "item", "label": "Dirige", "value": "Obispo Isaac Gutierrez" },
-    { "type": "item", "label": "Preludio", "value": "Timothy Gutierrez" },
+    { "type": "item", "label": "Dirige", "value": "Hno. Luis Bravo" },
+    { "type": "item", "label": "Preludio", "value": "Diana Acosta" },
     { "type": "item", "label": "Directora de Música", "value": "Sandra Flores" },
 
     { "type": "heading", "text": "Anuncios" },
     { "type": "note", "text": "Ajustes de diezmo" },
-    { "type": "note", "text": "Devocional navideño de la Primera Presidencia hoy a las 6pm" },
     { "type": "note", "text": "Cena de Navidad del barrio el 18 de Diciembre a las 6pm" },
 
-    { "type": "hymn", "label": "Primer Himno", "title": "Creo en Cristo", "number": 72, "director": "Henry Fernandez" },
+    { "type": "hymn", "label": "Primer Himno", "title": "Jesús en pesebre", "number": 125, "director": "Jacob Castaneda" },
     { "type": "item", "label": "Primera Oración", "value": "Por Invitación" },
 
     { "type": "heading", "text": "Asuntos de barrio y asuntos de estaca" },
 
-    { "type": "hymn", "label": "Himno Sacramental", "title": "Jesús de Nazaret", "number": 105, "director": "Timothy Gutierrez" },
+    { "type": "hymn", "label": "Himno Sacramental", "title": "La Santa Cena", "number": 103, "director": "Diana Acosta" },
 
     { "type": "note", "text": "Administración de la Santa Cena — Sacerdocio" },
 
-    { "type": "heading", "text": "Testimonios" },
+    { "type": "heading", "text": "Mensajes" },
+    { "type": "speaker", "name": "Hno. Jose Penuelas" },
+    { "type": "musical", "label": "Número Especial", "performer": "Familia Valdez" },
+    { "type": "speaker", "name": "Hno. Harold" },
 
     { "type": "heading", "text": "Clausura" },
-    { "type": "hymn", "label": "Último Himno", "title": "Yo sé que vive mi Señor", "number": 73, "director": "Henry Fernandez" },
+    { "type": "hymn", "label": "Último Himno", "title": "Escuchad el son triunfal", "number": 130, "director": "Jacob Castaneda" },
     { "type": "item", "label": "Última Oración", "value": "Por Invitación" }
   ]
 }
