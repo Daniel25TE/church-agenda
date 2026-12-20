@@ -2,7 +2,7 @@
   "wardName": "Barrio Westland 5",
   "stakeName": "Estaca West Jordan Utah Wasatch Meadows",
   "churchName": "De la Iglesia de Jesucristo de los Santos de los Últimos Días",
-  "date": "Domingo 13 de Diciembre 2026",
+  "date": "Domingo 20 de Diciembre 2026",
   "greeting": "BIENVENIDOS",
   "coverImage": "laie_hawaii_temple_lds.jpeg",
   "coverCaption": "Hawaii Temple — A village at the Polynesian Cultural Center in Hawaii.",
@@ -26,30 +26,26 @@
   },
   "agenda": [
     { "type": "item", "label": "Preside", "value": "Obispo Isaac Gutierrez" },
-    { "type": "item", "label": "Dirige", "value": "Hno. Luis Bravo" },
-    { "type": "item", "label": "Preludio", "value": "Diana Acosta" },
+    { "type": "item", "label": "Dirige", "value": "Hno. Jorge Miguel Navarrete" },
+    { "type": "item", "label": "Preludio", "value": "Neiza Navarrete" },
     { "type": "item", "label": "Directora de Música", "value": "Sandra Flores" },
 
     { "type": "heading", "text": "Anuncios" },
-    { "type": "note", "text": "Ajustes de diezmo" },
-    { "type": "note", "text": "Cena de Navidad del barrio el 18 de Diciembre a las 6pm" },
+    { "type": "note", "text": "Mudanza del barrio el 29 de diciembre" },
 
-    { "type": "hymn", "label": "Primer Himno", "title": "Jesús en pesebre", "number": 125, "director": "Jacob Castaneda" },
+    { "type": "hymn", "label": "Primer Himno", "title": "Venid, adoremos", "number": 124, "director": "Neiza Navarrete" },
     { "type": "item", "label": "Primera Oración", "value": "Por Invitación" },
 
     { "type": "heading", "text": "Asuntos de barrio y asuntos de estaca" },
 
-    { "type": "hymn", "label": "Himno Sacramental", "title": "La Santa Cena", "number": 103, "director": "Diana Acosta" },
+    { "type": "hymn", "label": "Himno Sacramental", "title": "Tan humilde al nacer", "number": 120, "director": "Neiza Navarrete" },
 
     { "type": "note", "text": "Administración de la Santa Cena — Sacerdocio" },
 
-    { "type": "heading", "text": "Mensajes" },
-    { "type": "speaker", "name": "Hno. Jose Penuelas" },
-    { "type": "musical", "label": "Número Especial", "performer": "Familia Valdez" },
-    { "type": "speaker", "name": "Hno. Harold" },
+    { "type": "musical", "label": "Número Especial", "performer": "A cargo de las organizaciones del barrio" },
 
     { "type": "heading", "text": "Clausura" },
-    { "type": "hymn", "label": "Último Himno", "title": "Escuchad el son triunfal", "number": 130, "director": "Jacob Castaneda" },
+    { "type": "hymn", "label": "Último Himno", "title": "¡Regocijad! Jesús nació", "number": 123, "director": "Hno. Carlson" },
     { "type": "item", "label": "Última Oración", "value": "Por Invitación" }
   ]
 }
